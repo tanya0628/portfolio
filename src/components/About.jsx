@@ -29,7 +29,7 @@ const About = () => {
           className="text-lg leading-relaxed text-gray-300 max-w-3xl mx-auto"
         >
           Hello! 👋 I’m{" "}
-          <span className="text-indigo-400 font-semibold">Your Name</span>, a
+          <span className="text-indigo-400 font-semibold">Tanya</span>, a
           passionate{" "}
           <span className="text-indigo-300">Full-Stack Web Developer</span>. I
           love creating modern, responsive, and user-friendly applications using
