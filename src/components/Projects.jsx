@@ -39,6 +39,15 @@ const projects = [
     live: "https://lnkd.in/g6N5Zm7Z",
     color: "from-indigo-500 to-purple-600",
   },
+  {
+    title: "responsive-react-ui",
+    description:
+      "“Responsive React + Tailwind CSS website interface focused on speed and simplicity.”",
+    tech: ["React", "Tailwind"],
+    github: "https://github.com/tanya0628/web",
+    live: "https://web-cyan-ten-38.vercel.app/",
+    color: "from-indigo-500 to-purple-600",
+  }
 ];
 
 
